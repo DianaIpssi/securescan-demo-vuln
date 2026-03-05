@@ -1,3 +1,3 @@
 <?php
 $name = $_GET["name"];
-echo $name; // XSS
+echo htmlspecialchars($name, ENT_QUOTES, "UTF-8"); // XSS
